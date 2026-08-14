@@ -1,5 +1,7 @@
 node_modules/
 .next/
+.vinext/
+.wrangler/
 .DS_Store
 *.log
 .env*
