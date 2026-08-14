@@ -1,8 +1,8 @@
 export default {
-  "clientEntryUrl": "/_next/static/chunks/index-pyspwlde.js",
+  "clientEntryUrl": "/_next/static/chunks/index-OgyWPj1J.js",
   "clientEntryDeps": {
     "js": [
-      "/_next/static/chunks/index-pyspwlde.js",
+      "/_next/static/chunks/index-OgyWPj1J.js",
       "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
       "/_next/static/chunks/framework-w3QbIPEH.js",
       "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
@@ -17,7 +17,7 @@ export default {
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/supabase-DcqyLKaL.js",
         "/_next/static/chunks/MediaUpload-Bnu7Mt1b.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
       ],
       "css": []
@@ -29,7 +29,7 @@ export default {
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/supabase-DcqyLKaL.js",
         "/_next/static/chunks/MediaUpload-Bnu7Mt1b.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
       ],
       "css": []
@@ -40,7 +40,7 @@ export default {
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/supabase-DcqyLKaL.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
       ],
       "css": []
@@ -52,7 +52,7 @@ export default {
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/supabase-DcqyLKaL.js",
         "/_next/static/chunks/PageTracker-gSKAO51E.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
       ],
       "css": []
@@ -63,29 +63,41 @@ export default {
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/supabase-DcqyLKaL.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
       ],
       "css": []
     },
     "6efdf509a785": {
       "js": [
-        "/_next/static/chunks/page-D2VUGnuS.js",
+        "/_next/static/chunks/page-B6mHXk1m.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/supabase-DcqyLKaL.js",
         "/_next/static/chunks/PageTracker-gSKAO51E.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
+        "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
+      ],
+      "css": []
+    },
+    "eb126db7174e": {
+      "js": [
+        "/_next/static/chunks/page-CwBL8xXP.js",
+        "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
+        "/_next/static/chunks/framework-w3QbIPEH.js",
+        "/_next/static/chunks/PageTracker-gSKAO51E.js",
+        "/_next/static/chunks/supabase-DcqyLKaL.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
       ],
       "css": []
     },
     "9006b7da2080": {
       "js": [
-        "/_next/static/chunks/ContentDetail-DfcqIrp9.js",
+        "/_next/static/chunks/ContentDetail-BtVmrwtP.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js",
         "/_next/static/chunks/supabase-DcqyLKaL.js",
         "/_next/static/chunks/PageTracker-gSKAO51E.js"
@@ -98,14 +110,14 @@ export default {
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/supabase-DcqyLKaL.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
       ],
       "css": []
     },
     "9276801271d6": {
       "js": [
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
@@ -114,7 +126,7 @@ export default {
     },
     "0b874ad30386": {
       "js": [
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
@@ -123,7 +135,7 @@ export default {
     },
     "593f344dc510": {
       "js": [
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
@@ -132,7 +144,7 @@ export default {
     },
     "bad85346fc72": {
       "js": [
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
@@ -141,17 +153,17 @@ export default {
     },
     "15c18cfaeeff": {
       "js": [
-        "/_next/static/chunks/layout-segment-context-CjTrAMbC.js",
+        "/_next/static/chunks/layout-segment-context-YT3ZkJ3n.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js",
-        "/_next/static/chunks/index-pyspwlde.js"
+        "/_next/static/chunks/index-OgyWPj1J.js"
       ],
       "css": []
     },
     "8c0f216c4604": {
       "js": [
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
@@ -163,7 +175,7 @@ export default {
         "/_next/static/chunks/streamed-icons-Bu1Xpx6n.js",
         "/_next/static/chunks/rolldown-runtime-hePW80VL.js",
         "/_next/static/chunks/framework-w3QbIPEH.js",
-        "/_next/static/chunks/index-pyspwlde.js",
+        "/_next/static/chunks/index-OgyWPj1J.js",
         "/_next/static/chunks/navigation-errors-_w7Dyjo3.js"
       ],
       "css": []
@@ -173,7 +185,7 @@ export default {
     "app/layout.tsx": {
       "js": [],
       "css": [
-        "/_next/static/css/layout.BMhUO3yj.css"
+        "/_next/static/css/layout.D6l2I1vq.css"
       ]
     }
   }

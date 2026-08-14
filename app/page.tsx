@@ -8,14 +8,14 @@ type Lang = "lt" | "en";
 
 const copy = {
   lt: {
-    nav: ["Veiklos", "Sport4All", "Komanda", "Kontaktai"],
+    nav: ["Veiklos", "Projektai", "Straipsniai", "Apie mus"],
     kicker: "SPORTAS · AUGIMAS · BENDRUOMENĖ",
     hero: ["Auginame talentą.", "Stipriname žmogų."],
-    intro: "Padedame vaikams ir jaunimui atrasti judėjimo džiaugsmą, ugdyti pasitikėjimą ir augti komandoje — aikštelėje ir už jos ribų.",
+    intro: "Kuriame sporto patirtis, kuriose vaikai ir jaunimas mokosi ne tik žaisti krepšinį, bet ir pasitikėti savimi, bendradarbiauti bei siekti savo tikslų.",
     start: "Atrasti veiklas", partner: "Tapti partneriu", since: "KAUNAS · NUO 2024",
     mission: "Mūsų aikštelėje svarbus kiekvienas.",
-    missionText: "„Mažieji talentai“ — sporto bendruomenė, kuri per krepšinį, stovyklas ir prasmingas patirtis padeda jaunam žmogui atrasti savo stiprybes.",
-    values: [["Judėk", "Kasdienės krepšinio treniruotės Kaune ir aplinkiniuose rajonuose."], ["Augk", "Stovyklos, varžybos ir iššūkiai, ugdantys discipliną bei atsparumą."], ["Priklausyk", "Saugi bendruomenė, kurioje palaikymas svarbiau už rezultatą."]],
+    missionText: "„Mažieji talentai“ vienija trenerius, vaikus, tėvus ir partnerius, kurie tiki sporto galia. Mums svarbus kiekvieno vaiko progresas, saugi aplinka ir bendruomenė, į kurią norisi sugrįžti.",
+    values: [["Treniruotės", "Reguliarios krepšinio treniruotės skirtingo amžiaus ir pasirengimo vaikams Kaune."], ["Stovyklos", "Aktyvios dienos, technikos tobulinimas, naujos draugystės ir vertingos patirtys."], ["Renginiai", "Varžybos, 1 prieš 1, 3 prieš 3 ir 5 prieš 5 žaidimai bei smagūs sportiniai iššūkiai."]],
     projectLabel: "ERASMUS+ KA210 · 2025",
     projectTitle: "Sporto kelias kiekvienam.",
     projectText: "Sport4All kuria lygias galimybes klausos negalią turintiems jaunuoliams atpažinti savo sportinius talentus ir aktyviai dalyvauti bendruomenėje.",
@@ -25,7 +25,7 @@ const copy = {
     contactText: "Ieškote treniruočių, stovyklos ar patikimo Erasmus+ partnerio? Parašykite — atsakysime asmeniškai.",
   },
   en: {
-    nav: ["Activities", "Sport4All", "Team", "Contact"],
+    nav: ["Activities", "Projects", "Articles", "About us"],
     kicker: "SPORT · GROWTH · COMMUNITY",
     hero: ["Growing talent.", "Strengthening people."],
     intro: "We help children and young people discover the joy of movement, build confidence and grow as a team — on and beyond the court.",
@@ -57,7 +57,7 @@ export default function Home() {
     <PageTracker path="/" />
     <header className="lt-nav">
       <a className="lt-logo" href="#top"><b>MT</b><span>MAŽIEJI<br/>TALENTAI</span></a>
-      <nav>{t.nav.map((x,i)=><a key={x} href={["#veiklos","#sport4all","/apie-mus","/kontaktai"][i]}>{x}</a>)}</nav>
+      <nav>{t.nav.map((x,i)=><a key={x} href={["/veiklos","/projektai","/straipsniai","/apie-mus"][i]}>{x}</a>)}</nav>
       <button onClick={toggle}>{lang.toUpperCase()} ↔</button>
     </header>
     <section className="lt-hero" id="top">
@@ -67,9 +67,10 @@ export default function Home() {
     </section>
     <section className="lt-mission"><span>01 / KAS MES</span><h2>{t.mission}</h2><p>{t.missionText}</p><a href="/apie-mus">{lang === "lt" ? "Susipažinti su mumis" : "Meet our team"} →</a></section>
     <section className="lt-values" id="veiklos">{t.values.map(([title,text],i)=><article key={title}><span>0{i+1}</span><div className="lt-ball">●</div><h3>{title}</h3><p>{text}</p></article>)}</section>
+    <div className="lt-activities-link"><a className="lt-btn ghost" href="/veiklos">{lang === "lt" ? "Visos mūsų veiklos" : "All our activities"} →</a></div>
     <section className="lt-project" id="sport4all"><div className="lt-project-photo"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1400&q=85" alt="Krepšinio treniruotė"/></div><div><small>{t.projectLabel}</small><h2>{t.projectTitle}</h2><p>{t.projectText}</p><ul>{t.outcomes.map(x=><li key={x}>↗ {x}</li>)}</ul><a className="lt-btn orange" href="/projektai">{lang === "lt" ? "Visi projektai" : "All projects"} →</a></div></section>
     <section className="lt-team"><span>03 / KOMANDA</span><h2>{t.team}</h2><div><article><b>ŠM</b><h3>Šarūnas Mickus</h3><p>{lang === "lt" ? "Įkūrėjas, vadovas ir krepšinio treneris" : "Founder, director and basketball coach"}</p></article><article><b>AM</b><h3>Aurimas Mickus</h3><p>{lang === "lt" ? "Projektų vadovas ir vizualinės komunikacijos specialistas" : "Project manager and visual communication specialist"}</p></article></div></section>
     <section className="lt-cta"><small>PRISIJUNK PRIE KOMANDOS</small><h2>{t.contact}</h2><p>{t.contactText}</p><a className="lt-btn light" href="/kontaktai">{lang === "lt" ? "Susisiekti" : "Get in touch"} →</a></section>
-    <footer><a className="lt-logo" href="#top"><b>MT</b><span>MAŽIEJI<br/>TALENTAI</span></a><div><a href="mailto:talentaimazieji@gmail.com">talentaimazieji@gmail.com</a><span>+370 670 41158</span><span>Baltijos g. 11-70, Kaunas</span></div><div><a href="/admin">Administravimas</a><a href="/privatumas">Privatumas</a><a href="/slapukai">Slapukai</a></div><small>© 2026 MAŽIEJI TALENTAI · OID E10392379</small></footer>
+    <footer><a className="lt-logo" href="#top"><b>MT</b><span>MAŽIEJI<br/>TALENTAI</span></a><div><a href="mailto:talentaimazieji@gmail.com">talentaimazieji@gmail.com</a><span>+370 670 41158</span><span>Baltijos g. 11-70, Kaunas</span></div><div><a href="/veiklos">Veiklos</a><a href="/projektai">Projektai</a><a href="/straipsniai">Straipsniai</a><a href="/admin">Administravimas</a><a href="/privatumas">Privatumas</a></div><small>© 2026 MAŽIEJI TALENTAI · OID E10392379</small></footer>
   </main>;
 }

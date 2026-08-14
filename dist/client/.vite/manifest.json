@@ -99,7 +99,7 @@
     ]
   },
   "app/page.tsx": {
-    "file": "_next/static/chunks/page-D2VUGnuS.js",
+    "file": "_next/static/chunks/page-B6mHXk1m.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
@@ -110,8 +110,19 @@
       "_PageTracker-gSKAO51E.js"
     ]
   },
+  "app/veiklos/page.tsx": {
+    "file": "_next/static/chunks/page-CwBL8xXP.js",
+    "name": "page",
+    "src": "app/veiklos/page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js",
+      "_framework-w3QbIPEH.js",
+      "_PageTracker-gSKAO51E.js"
+    ]
+  },
   "components/ContentDetail.tsx": {
-    "file": "_next/static/chunks/ContentDetail-DfcqIrp9.js",
+    "file": "_next/static/chunks/ContentDetail-BtVmrwtP.js",
     "name": "ContentDetail",
     "src": "components/ContentDetail.tsx",
     "isDynamicEntry": true,
@@ -135,7 +146,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-CSc2szWh.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-BIhuyzHb.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -144,7 +155,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-CjTrAMbC.js",
+    "file": "_next/static/chunks/layout-segment-context-YT3ZkJ3n.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -166,7 +177,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-pyspwlde.js",
+    "file": "_next/static/chunks/index-OgyWPj1J.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -187,7 +198,8 @@
       "components/ContentDetail.tsx",
       "components/ContentListing.tsx",
       "app/admin/page.tsx",
-      "app/admin/svetaine/page.tsx"
+      "app/admin/svetaine/page.tsx",
+      "app/veiklos/page.tsx"
     ]
   }
 }
