@@ -3646,3 +3646,142 @@ footer {
   .public-footer { grid-template-columns: 1fr; gap: 38px; padding: 58px 20px 28px; }
   .public-footer > small { grid-column: auto; }
 }
+
+/* Complete small-screen pass across public pages and administration. */
+@media (max-width: 600px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  main { min-width: 0; }
+  img, video, iframe { max-width: 100%; }
+  h1, h2, h3, p, a, span { overflow-wrap: break-word; }
+  button, input, select, textarea { font-size: 16px; }
+
+  .lt-nav {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    height: auto;
+    min-height: 78px;
+    padding: 12px 18px 8px;
+  }
+  .lt-nav nav {
+    display: flex;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: flex-start;
+    gap: 22px;
+    width: 100%;
+    margin-top: 11px;
+    padding: 13px 0 8px;
+    overflow-x: auto;
+    border-top: 1px solid #2028221f;
+    scrollbar-width: none;
+  }
+  .lt-nav nav::-webkit-scrollbar { display: none; }
+  .lt-nav nav a { flex: 0 0 auto; font-size: .72rem; }
+  .lt-nav button { padding: 9px 12px; }
+  .lt-logo b { width: 40px; height: 40px; }
+
+  .lt-hero { padding: 52px 20px 68px; gap: 42px; }
+  .lt-hero::before { width: 110px; height: 110px; border-width: 22px; }
+  .lt-hero h1 { font-size: clamp(3rem, 15vw, 3.65rem); line-height: .92; }
+  .lt-hero-copy p { font-size: 1rem; }
+  .lt-hero-photo { width: calc(100% - 10px); height: 330px; }
+  .lt-mission, .lt-cta { padding: 68px 20px; }
+  .lt-mission { gap: 28px; }
+  .lt-mission h2, .lt-project h2, .lt-cta h2 { font-size: clamp(2.65rem, 13vw, 3.45rem); }
+  .lt-values { padding: 42px 20px; }
+  .lt-values article { min-height: 0; padding: 38px 28px; }
+  .lt-values h3 { font-size: 2.55rem; }
+  .lt-ball { margin: 28px 0 16px; }
+  .lt-project { padding: 68px 20px; gap: 48px; }
+  .lt-project-photo { min-height: 310px; border-radius: 20px 110px 20px 20px; }
+  .lt-cta::after { display: none; }
+  .lt-site footer { padding: 52px 20px 28px; gap: 34px; }
+
+  .public-header { padding-inline: 16px; }
+  .public-nav-links { gap: 20px; }
+  .public-nav-links a { font-size: .64rem; }
+  .public-header .brand-mark { width: 40px; height: 40px; }
+  .public-footer { padding-inline: 20px; }
+
+  .about-hero { min-height: auto; padding: 72px 20px 58px; }
+  .about-hero h1 { font-size: clamp(3rem, 14vw, 3.6rem); line-height: .92; }
+  .about-manifesto, .impact-page, .portfolio-section, .partners-section { padding: 64px 20px; }
+  .about-manifesto h2, .portfolio-section h2, .partners-section h2 { font-size: clamp(2.4rem, 12vw, 3.2rem); }
+  .impact-big { grid-template-columns: 1fr; }
+  .impact-big > div { border-right: 0; border-bottom: 1px solid #20282233; }
+  .portfolio-list > div { grid-template-columns: 58px minmax(0, 1fr); gap: 14px; }
+  .partner-cloud { gap: 8px; }
+  .partner-cloud span { padding: 10px 13px; font-size: .7rem; }
+
+  .activities-hero { padding: 58px 20px; gap: 22px; }
+  .activities-hero h1 { font-size: clamp(3rem, 14vw, 3.55rem); }
+  .activities-list { padding: 0 20px 70px; }
+  .activities-list article { padding: 38px 0; gap: 26px; }
+  .activity-image { height: 270px; border-radius: 18px 95px 18px 18px; }
+  .activities-list article:nth-child(even) .activity-image { border-radius: 95px 18px 18px 18px; }
+  .activity-copy h2 { font-size: 2.55rem; }
+  .activities-cta { padding: 64px 20px; }
+  .activities-cta h2 { font-size: 3rem; }
+
+  .listing-intro { padding: 58px 20px 48px; }
+  .listing-intro h1 { font-size: clamp(3rem, 14vw, 3.6rem); line-height: .92; }
+  .listing-grid { padding: 0 16px 68px; }
+  .listing-image { height: 235px; }
+  .listing-card .listing-meta, .listing-card h2, .listing-card p, .listing-card > b { margin-inline: 18px; }
+  .listing-card h2 { font-size: 1.7rem; }
+
+  .content-hero { padding: 58px 18px 60px; }
+  .content-hero h1 { font-size: clamp(3rem, 14vw, 3.55rem); line-height: .91; }
+  .content-hero > p { font-size: 1rem; }
+  .content-cover { min-height: 250px; height: 72vw; }
+  .content-body { padding: 58px 18px; }
+  .content-copy h2 { font-size: 2.15rem; }
+  .content-copy blockquote { margin: 28px 0; padding: 22px 20px; }
+  .project-detail-block, .project-lists, .project-gallery, .project-documents { padding: 58px 18px; }
+  .project-gallery figure { height: 245px; }
+  .content-end { padding: 54px 18px; }
+
+  .contact-layout { min-height: auto; }
+  .contact-intro, .contact-form-wrap { padding: 58px 20px; }
+  .contact-intro h1 { font-size: clamp(3rem, 14vw, 3.55rem); }
+  .contact-form-head { grid-template-columns: 1fr; gap: 12px; }
+  .contact-form-head span { display: none; }
+  .contact-form-wrap form { gap: 18px; }
+  .form-row { grid-template-columns: 1fr; }
+  .contact-submit { width: 100%; min-height: 52px; }
+
+  .legal-page article { margin: 14px 10px 50px; padding: 52px 18px; border-radius: 16px; }
+  .legal-page h1 { font-size: clamp(3rem, 14vw, 3.6rem); margin: 28px 0 38px; }
+  .legal-lead { font-size: 1.15rem !important; padding-bottom: 30px; margin-bottom: 40px !important; }
+
+  .studio-top { padding-inline: 12px; }
+  .studio-top .brand-mark { flex: 0 0 auto; }
+  .studio-top-actions { gap: 8px; }
+  .studio-publish { padding: 10px 12px; }
+  .site-admin-tabs { padding: 8px 12px; scrollbar-width: none; }
+  .site-admin-tabs::-webkit-scrollbar { display: none; }
+  .site-admin-tabs button { flex: 0 0 auto; min-height: 44px; }
+  .site-admin-body { padding: 20px 10px 60px; }
+  .settings-form, .stats-panel, .manage-grid > div { padding: 18px 14px; }
+  .block-heading { grid-template-columns: 1fr; }
+  .block-heading > span { display: none; }
+  .manage-head { align-items: flex-start; gap: 14px; }
+  .manage-head h2 { font-size: 1.55rem; }
+  .manage-row { grid-template-columns: 42px minmax(0, 1fr) auto 26px; gap: 8px; }
+  .manage-row strong { min-width: 0; }
+  .manage-row button { padding: 8px 2px; }
+  .stat-cards { grid-template-columns: 1fr; }
+  .stats-list > div { grid-template-columns: 30px minmax(0, 1fr) 55px; padding-inline: 5px; }
+  .editor-canvas { padding-inline: 14px; }
+  .workspace-head { padding-inline: 14px; }
+}
+
+@media (max-width: 370px) {
+  .lt-logo span, .footer-logo span { display: none; }
+  .lt-hero h1, .about-hero h1, .activities-hero h1, .listing-intro h1,
+  .content-hero h1, .contact-intro h1, .legal-page h1 { font-size: 2.85rem; }
+  .public-nav-links { gap: 17px; }
+  .public-nav-links a { font-size: .6rem; }
+  .manage-row { grid-template-columns: 40px minmax(0, 1fr) 24px; }
+  .manage-row button:nth-last-child(2) { grid-column: 2; }
+}
