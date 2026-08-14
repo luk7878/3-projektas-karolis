@@ -2,6 +2,7 @@
 import { FormEvent, useEffect, useState } from "react";
 import { supabase } from "../../lib/supabase";
 import { PublicFooter, PublicHeader } from "../../components/PublicChrome";
+import PageTracker from "../../components/PageTracker";
 export default function ContactPage() {
   const [lang, setLang] = useState<"lt" | "en">("lt"),
     [sent, setSent] = useState(false),
@@ -41,6 +42,7 @@ export default function ContactPage() {
   };
   return (
     <main className="contact-page">
+      <PageTracker path="/kontaktai" />
       <PublicHeader lang={lang} onToggle={toggle} />
       <section className="contact-layout">
         <div className="contact-intro">
@@ -50,29 +52,30 @@ export default function ContactPage() {
           <h1>
             {lt ? (
               <>
-                Pasikalbėkime
+                Pradėkime
                 <br />
-                <em>apie sportą.</em>
+                <em>nuo pokalbio.</em>
               </>
             ) : (
               <>
-                Let’s talk
+                Let’s start
                 <br />
-                <em>about sport.</em>
+                <em>with a conversation.</em>
               </>
             )}
           </h1>
           <p>
             {lt
-              ? "Parašykite apie treniruotes, stovyklas, partnerystę ar Erasmus+ projektą. Atsakysime asmeniškai."
-              : "Write to us about training, camps, partnerships or an Erasmus+ project. We’ll reply personally."}
+              ? "Domina treniruotės, stovykla ar bendras projektas? Trumpai papasakokite, ko ieškote, ir atsakysime asmeniškai."
+              : "Interested in training, a camp or a joint project? Tell us briefly what you are looking for and we will reply personally."}
           </p>
           <div className="contact-direct">
-            <a href="mailto:talentaimazieji@gmail.com">
-              talentaimazieji@gmail.com ↗
-            </a>
-            <span>Baltijos g. 11-70, Kaunas</span>
-            <span>+370 670 41158</span>
+            <small>{lt ? "TIESIOGINIAI KONTAKTAI" : "DIRECT CONTACT"}</small>
+            <div className="contact-channels">
+              <a href="mailto:talentaimazieji@gmail.com"><span>{lt ? "EL. PAŠTAS" : "EMAIL"}</span><b>talentaimazieji@gmail.com</b><i>↗</i></a>
+              <a href="tel:+37067041158"><span>{lt ? "TELEFONAS" : "PHONE"}</span><b>+370 670 41158</b><i>↗</i></a>
+              <div><span>{lt ? "ADRESAS" : "ADDRESS"}</span><b>Baltijos g. 11-70, Kaunas</b></div>
+            </div>
           </div>
         </div>
         <div className="contact-form-wrap">
@@ -104,7 +107,7 @@ export default function ContactPage() {
             <form onSubmit={submit}>
               <div className="contact-form-head">
                 <span>01</span>
-                <h2>{lt ? "Papasakokite trumpai" : "Tell us briefly"}</h2>
+                <div><small>{lt ? "UŽKLAUSOS FORMA" : "INQUIRY FORM"}</small><h2>{lt ? "Kuo galime padėti?" : "How can we help?"}</h2></div>
               </div>
               <div className="contact-row">
                 <label>

@@ -65,17 +65,33 @@ export default function AboutPage() {
       <section className="about-manifesto">
         <span>01</span>
         <div>
-          <h2>{lt ? "Kodėl egzistuojame" : "Why we exist"}</h2>
+          <h2>{lt ? "Sportas – pradžia. Augimas – tikslas." : "Sport is the start. Growth is the goal."}</h2>
           <p>
             {lt
-              ? "Skatiname vaikus ir jaunimą judėti, domėtis sportu ir kurti sveikus įpročius. Krepšinis mums yra ne tik fizinis aktyvumas, bet ir būdas ugdyti charakterį, drausmę bei pasitikėjimą."
-              : "We encourage children and young people to move, enjoy sport and build healthy habits. Basketball is not only physical activity, but a way to develop character, discipline and confidence."}
+              ? "Kuriame veiklas, kuriose vaikai ir jaunimas gali saugiai judėti, mokytis ir atrasti savo stiprybes. Krepšinis mums yra priemonė ugdyti pasitikėjimą, atsakomybę ir gebėjimą veikti drauge."
+              : "We create activities where children and young people can move, learn and discover their strengths safely. Basketball is our way to build confidence, responsibility and the ability to work together."}
           </p>
           <p>
             {lt
-              ? "Kasdienės treniruotės, sporto stovyklos, varžybos ir partnerystės su sporto mokyklomis leidžia kiekvienam jaunam atletui mokytis, draugauti ir siekti savo potencialo."
-              : "Daily training, sports camps, competitions and partnerships with sports schools allow every young athlete to learn, connect and pursue their potential."}
+              ? "Treniruotes, stovyklas, renginius ir tarptautinius projektus jungiame į prasmingą patirtį, kurioje svarbus ne vien rezultatas, bet ir žmogus."
+              : "We connect training, camps, events and international projects into meaningful experiences where the person matters as much as the result."}
           </p>
+        </div>
+      </section>
+      <section className="about-principles">
+        <div className="section-label">[ {lt ? "KAIP VEIKIAME" : "HOW WE WORK"} ]</div>
+        <div className="principles-grid">
+          {[
+            ["01", lt ? "Judame" : "Move", lt ? "Reguliarus sportas padeda kurti sveikus įpročius ir atrasti judėjimo džiaugsmą." : "Regular sport helps build healthy habits and discover the joy of movement."],
+            ["02", lt ? "Augame" : "Grow", lt ? "Mokomės siekti tikslo, priimti iššūkius ir pasitikėti savo jėgomis." : "We learn to pursue goals, face challenges and trust our abilities."],
+            ["03", lt ? "Kuriame ryšį" : "Connect", lt ? "Stipriname bendrystę tarp vaikų, šeimų, organizacijų ir tarptautinių partnerių." : "We strengthen connections among children, families, organisations and international partners."],
+          ].map(([number, title, text]) => (
+            <article key={number}>
+              <span>{number}</span>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
         </div>
       </section>
       <section className="impact-page">
@@ -113,7 +129,7 @@ export default function AboutPage() {
           <div className="section-label">
             [ {lt ? "PATIRTIS" : "EXPERIENCE"} ]
           </div>
-          <h2>{lt ? "Projektų kelias" : "Project timeline"}</h2>
+          <h2>{lt ? "Patirtis, kuri virsta veiksmais" : "Experience turned into action"}</h2>
         </div>
         <div className="portfolio-list">
           {portfolio.map(([year, name, type]) => (
