@@ -3638,9 +3638,11 @@ footer {
 @media (max-width: 900px) {
   .public-header {
     grid-template-columns: 1fr auto auto;
+    height: auto !important;
     min-height: 0;
     padding: 13px 20px;
     column-gap: 9px;
+    align-content: start;
   }
   .public-header > .public-language { grid-column: 2; grid-row: 1; }
   .public-menu-toggle {
