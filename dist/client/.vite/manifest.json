@@ -53,7 +53,7 @@
     ]
   },
   "app/admin/svetaine/page.tsx": {
-    "file": "_next/static/chunks/page-84oqGe3X.js",
+    "file": "_next/static/chunks/page-DK1u60Hc.js",
     "name": "page",
     "src": "app/admin/svetaine/page.tsx",
     "isDynamicEntry": true,
@@ -76,7 +76,7 @@
     ]
   },
   "app/apie-mus/page.tsx": {
-    "file": "_next/static/chunks/page-ByDC6o5m.js",
+    "file": "_next/static/chunks/page-CjxtPN7t.js",
     "name": "page",
     "src": "app/apie-mus/page.tsx",
     "isDynamicEntry": true,
@@ -84,22 +84,25 @@
       "_rolldown-runtime-hePW80VL.js",
       "_framework-w3QbIPEH.js",
       "_supabase-DcqyLKaL.js",
-      "_PageTracker-gSKAO51E.js"
+      "_PageTracker-gSKAO51E.js",
+      "components/PublicChrome.tsx"
     ]
   },
   "app/kontaktai/page.tsx": {
-    "file": "_next/static/chunks/page-5zOF75oC.js",
+    "file": "_next/static/chunks/page-DU6TpU7M.js",
     "name": "page",
     "src": "app/kontaktai/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-hePW80VL.js",
       "_framework-w3QbIPEH.js",
-      "_supabase-DcqyLKaL.js"
+      "_supabase-DcqyLKaL.js",
+      "_PageTracker-gSKAO51E.js",
+      "components/PublicChrome.tsx"
     ]
   },
   "app/page.tsx": {
-    "file": "_next/static/chunks/page-B6mHXk1m.js",
+    "file": "_next/static/chunks/page-C6gvcfgZ.js",
     "name": "page",
     "src": "app/page.tsx",
     "isDynamicEntry": true,
@@ -107,22 +110,24 @@
       "_rolldown-runtime-hePW80VL.js",
       "_framework-w3QbIPEH.js",
       "_supabase-DcqyLKaL.js",
-      "_PageTracker-gSKAO51E.js"
+      "_PageTracker-gSKAO51E.js",
+      "components/PublicChrome.tsx"
     ]
   },
   "app/veiklos/page.tsx": {
-    "file": "_next/static/chunks/page-CwBL8xXP.js",
+    "file": "_next/static/chunks/page-BfD2Bx6e.js",
     "name": "page",
     "src": "app/veiklos/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-hePW80VL.js",
       "_framework-w3QbIPEH.js",
-      "_PageTracker-gSKAO51E.js"
+      "_PageTracker-gSKAO51E.js",
+      "components/PublicChrome.tsx"
     ]
   },
   "components/ContentDetail.tsx": {
-    "file": "_next/static/chunks/ContentDetail-gcb_kDBq.js",
+    "file": "_next/static/chunks/ContentDetail-8ObP49jC.js",
     "name": "ContentDetail",
     "src": "components/ContentDetail.tsx",
     "isDynamicEntry": true,
@@ -131,22 +136,34 @@
       "_framework-w3QbIPEH.js",
       "virtual:vinext-app-browser-entry",
       "_supabase-DcqyLKaL.js",
-      "_PageTracker-gSKAO51E.js"
+      "_PageTracker-gSKAO51E.js",
+      "components/PublicChrome.tsx"
     ]
   },
   "components/ContentListing.tsx": {
-    "file": "_next/static/chunks/ContentListing-BCSY1z6s.js",
+    "file": "_next/static/chunks/ContentListing-CQsrAvwE.js",
     "name": "ContentListing",
     "src": "components/ContentListing.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-hePW80VL.js",
       "_framework-w3QbIPEH.js",
-      "_supabase-DcqyLKaL.js"
+      "_supabase-DcqyLKaL.js",
+      "components/PublicChrome.tsx"
+    ]
+  },
+  "components/PublicChrome.tsx": {
+    "file": "_next/static/chunks/PublicChrome-D_Uzz_LO.js",
+    "name": "PublicChrome",
+    "src": "components/PublicChrome.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js",
+      "_framework-w3QbIPEH.js"
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-DfTk1x3m.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-Ba8lucM0.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -155,7 +172,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-g_dUO3pv.js",
+    "file": "_next/static/chunks/layout-segment-context-ChFntSUs.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -177,7 +194,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-BO2Wg3K4.js",
+    "file": "_next/static/chunks/index-DXEpfsUJ.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -197,6 +214,7 @@
       "node_modules/vinext/dist/shims/streamed-icons.js",
       "components/ContentDetail.tsx",
       "components/ContentListing.tsx",
+      "components/PublicChrome.tsx",
       "app/admin/page.tsx",
       "app/admin/svetaine/page.tsx",
       "app/veiklos/page.tsx"

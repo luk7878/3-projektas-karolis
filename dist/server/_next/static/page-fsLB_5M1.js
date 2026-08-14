@@ -1,0 +1,1 @@
+import{t as e}from"./framework~index~layout~page~page~page~page~page~page~app-page-cache-render~app-page-cache~a~np604id3-w7AJ4TTv.js";import{t}from"./ContentListing-HxZ-An5d.js";var n=e();function r(){return(0,n.jsx)(t,{kind:`articles`})}export{r as default};

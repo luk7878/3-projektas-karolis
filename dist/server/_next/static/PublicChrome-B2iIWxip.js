@@ -1,0 +1,1 @@
+import{t as e}from"./server-DA8S7wp1.js";var t=e(()=>{throw Error(`Unexpectedly client reference export 'PublicHeader' is called on server`)},`a448b6ba86e2`,`PublicHeader`),n=e(()=>{throw Error(`Unexpectedly client reference export 'PublicFooter' is called on server`)},`a448b6ba86e2`,`PublicFooter`);export{t as n,n as t};
