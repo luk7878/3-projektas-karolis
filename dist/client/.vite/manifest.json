@@ -122,7 +122,7 @@
     ]
   },
   "components/ContentDetail.tsx": {
-    "file": "_next/static/chunks/ContentDetail-4NuH2HlR.js",
+    "file": "_next/static/chunks/ContentDetail-gcb_kDBq.js",
     "name": "ContentDetail",
     "src": "components/ContentDetail.tsx",
     "isDynamicEntry": true,
@@ -146,7 +146,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-BYJh9mVK.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-DfTk1x3m.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -155,7 +155,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-_a-FwRRN.js",
+    "file": "_next/static/chunks/layout-segment-context-g_dUO3pv.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -177,7 +177,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-DPg3Sunm.js",
+    "file": "_next/static/chunks/index-BO2Wg3K4.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
