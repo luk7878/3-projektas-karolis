@@ -3849,3 +3849,45 @@ footer {
   .contact-form-wrap form { padding: 24px 18px; border-radius: 16px; }
   .contact-form-head > span { display: none; }
 }
+
+/* About and Contact inherit the exact colour hierarchy of the home page. */
+.about-page,
+.contact-page {
+  --forest: #244b3a;
+  --cream: #f7f1e5;
+  --berry: #a93f55;
+  --butter: #f1c95b;
+  --clay: #d78061;
+  --charcoal: #202822;
+}
+.about-hero,
+.contact-intro {
+  background: var(--cream);
+  color: var(--charcoal);
+}
+.about-hero .section-label,
+.contact-intro .section-label {
+  color: var(--berry);
+}
+.about-hero h1,
+.contact-intro h1 {
+  color: var(--forest);
+}
+.about-hero h1 em,
+.contact-intro h1 em {
+  color: var(--forest);
+  text-decoration: underline;
+  text-decoration-thickness: .08em;
+  text-decoration-color: var(--butter);
+  text-underline-offset: .09em;
+}
+.about-hero > p,
+.contact-intro > p { color: #4d5a52; }
+.about-hero::after { border-color: var(--butter); opacity: .55; }
+.contact-intro::after { color: var(--berry); opacity: .15; }
+.contact-direct > small { color: var(--berry); }
+.contact-channels > * { color: var(--forest); border-color: #244b3a35; }
+.contact-channels span { color: #68736b; }
+.contact-channels i { color: var(--berry); }
+.contact-form-wrap { background-color: var(--forest); }
+.contact-form-wrap form { background: var(--cream); }
