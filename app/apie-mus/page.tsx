@@ -5,55 +5,24 @@ import { supabase } from "../../lib/supabase";
 import PageTracker from "../../components/PageTracker";
 import { PublicFooter, PublicHeader } from "../../components/PublicChrome";
 
-const team = [
-  {
-    initials: "ŠM",
-    name: "Šarūnas Mickus",
-    role: {
-      lt: "Įkūrėjas, vadovas ir krepšinio treneris",
-      en: "Founder, director and basketball coach",
-    },
-    text: {
-      lt: "Lietuvos sporto universitete įgijo krepšinio trenerio kvalifikaciją, dirbo su Vilniaus, Kauno ir Panevėžio krepšinio mokyklomis. Organizuoja treniruotes, stovyklas, varžybas ir padeda augti jauniesiems treneriams.",
-      en: "A qualified basketball coach from the Lithuanian Sports University with experience across basketball schools in Vilnius, Kaunas and Panevėžys. He leads training, camps, competitions and mentors emerging coaches.",
-    },
-  },
-  {
-    initials: "AM",
-    name: "Aurimas Mickus",
-    role: { lt: "Projektų vadovas", en: "Project manager" },
-    text: {
-      lt: "Grafikos dizaino, komunikacijos ir projektų administravimo specialistas, dėstantis Kauno kolegijos Menų ir ugdymo fakultete. Turi Erasmus+ projektų, seminarų ir bendruomeninių renginių organizavimo patirties.",
-      en: "A graphic design, communication and project administration specialist who lectures at Kauno kolegija. He brings experience in Erasmus+ projects, seminars and community events.",
-    },
-  },
-];
-
 const portfolio = [
   ["2025", "Sport Pathway Model for Hearing-Impaired Youth — Sport4All", "Erasmus+ KA210"],
 ];
 
 export default function AboutPage() {
   const [lang, setLang] = useState<"lt" | "en">("lt");
-  const [liveTeam, setLiveTeam] = useState<Record<string, string>[]>([]),
-    [livePartners, setLivePartners] = useState<Record<string, string>[]>([]),
+  const [livePartners, setLivePartners] = useState<Record<string, string>[]>([]),
     [settings, setSettings] = useState<Record<string, string | number>>({});
   useEffect(() => {
     if (localStorage.getItem("little-talents-language") === "en") setLang("en");
     void Promise.all([
-      supabase
-        .from("team_members")
-        .select("*")
-        .eq("is_visible", true)
-        .order("sort_order"),
       supabase
         .from("partners")
         .select("*")
         .eq("is_visible", true)
         .order("sort_order"),
       supabase.from("site_settings").select("*").single(),
-    ]).then(([t, p, s]) => {
-      setLiveTeam((t.data || []) as Record<string, string>[]);
+    ]).then(([p, s]) => {
       setLivePartners((p.data || []) as Record<string, string>[]);
       setSettings(s.data || {});
     });
@@ -138,61 +107,6 @@ export default function AboutPage() {
             ? "Rodome tik dokumentais pagrįstus organizacijos rodiklius. Augant veikloms, šią skiltį papildysime dalyvių, šalių ir mokymų rezultatais."
             : "We publish only figures supported by organisational records. As our work grows, this section will include participant, country and training outcomes."}
         </p>
-      </section>
-      <section className="team-section">
-        <div className="team-head">
-          <div className="section-label light">
-            [ {lt ? "KOMANDA" : "TEAM"} ]
-          </div>
-          <h2>
-            {lt ? (
-              <>
-                Žmonės, kurie
-                <br />
-                <em>paverčia idėjas veikla.</em>
-              </>
-            ) : (
-              <>
-                People who turn
-                <br />
-                <em>ideas into action.</em>
-              </>
-            )}
-          </h2>
-        </div>
-        <div className="team-grid">
-          {(liveTeam.length
-            ? liveTeam
-            : team.map((x) => ({
-                name: x.name,
-                role_lt: x.role.lt,
-                role_en: x.role.en,
-                bio_lt: x.text.lt,
-                bio_en: x.text.en,
-                image_url: "",
-              }))
-          ).map((person) => (
-            <article key={person.name}>
-              {person.image_url ? (
-                <img
-                  className="team-avatar team-photo"
-                  src={person.image_url}
-                  alt={person.name}
-                />
-              ) : (
-                <div className="team-avatar">
-                  {person.name
-                    .split(" ")
-                    .map((x) => x[0])
-                    .join("")}
-                </div>
-              )}
-              <small>{person[`role_${lang}`]}</small>
-              <h3>{person.name}</h3>
-              <p>{person[`bio_${lang}`]}</p>
-            </article>
-          ))}
-        </div>
       </section>
       <section className="portfolio-section">
         <div>
