@@ -6,6 +6,19 @@ import { supabase } from "../lib/supabase";
 
 type Lang = "lt" | "en";
 
+function settingLines(value?: string) {
+  return value
+    ?.replace(/\\r\\n/g, "\n")
+    .replace(/\\n/g, "\n")
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean);
+}
+
+function settingText(value?: string) {
+  return settingLines(value)?.join(" ");
+}
+
 const copy = {
   lt: {
     nav: ["Veiklos", "Projektai", "Straipsniai", "Apie mus"],
@@ -52,6 +65,7 @@ export default function Home() {
     void supabase.from("site_settings").select("*").single().then(({ data }) => setSettings((data || {}) as Record<string, string>));
   }, []);
   const t = copy[lang];
+  const customHeroLines = settingLines(settings[`hero_title_${lang}`]);
   const toggle = () => { const n = lang === "lt" ? "en" : "lt"; setLang(n); localStorage.setItem("little-talents-language", n); document.documentElement.lang = n; };
   return <main className="lt-site">
     <PageTracker path="/" />
@@ -61,7 +75,7 @@ export default function Home() {
       <button onClick={toggle}>{lang.toUpperCase()} ↔</button>
     </header>
     <section className="lt-hero" id="top">
-      <div className="lt-hero-copy"><small>{t.kicker}</small><h1>{settings[`hero_title_${lang}`] || <>{t.hero[0]}<br/><em>{t.hero[1]}</em></>}</h1><p>{settings[`hero_text_${lang}`] || t.intro}</p><div><a className="lt-btn orange" href="#veiklos">{t.start} →</a><a className="lt-btn ghost" href="/kontaktai">{t.partner}</a></div></div>
+      <div className="lt-hero-copy"><small>{t.kicker}</small><h1>{customHeroLines?.length ? customHeroLines.map((line, index) => <span key={line}>{index > 0 && <br/>}{index === 0 ? line : <em>{line}</em>}</span>) : <>{t.hero[0]}<br/><em>{t.hero[1]}</em></>}</h1><p>{settingText(settings[`hero_text_${lang}`]) || t.intro}</p><div><a className="lt-btn orange" href="#veiklos">{t.start} →</a><a className="lt-btn ghost" href="/kontaktai">{t.partner}</a></div></div>
       <div className="lt-hero-photo"><img src={settings.hero_image_url || "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=1600&q=90"} alt="Jaunieji krepšininkai sporto salėje"/><span>{t.since}</span></div>
       <div className="lt-score"><b>01</b><span>TALENTAS</span><i>+</i><b>01</b><span>KOMANDA</span></div>
     </section>
