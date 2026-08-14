@@ -73,7 +73,7 @@ export default function ContentDetail({ kind }: { kind: Kind }) {
     })
     .filter((x) => x.title && x.url);
   return (
-    <main className="content-page">
+    <main className={`content-page ${project ? "project-page" : "article-page"}`}>
       <PageTracker
         path={`/${project ? "projektai" : "straipsniai"}/${String(item.slug || params.slug)}`}
       />
@@ -98,6 +98,9 @@ export default function ContentDetail({ kind }: { kind: Kind }) {
       </header>
       <article>
         <section className="content-hero">
+          <span className="content-hero-mark" aria-hidden="true">
+            {project ? "P" : "N"}
+          </span>
           <div className="content-kicker">
             <span>
               {project
@@ -140,6 +143,7 @@ export default function ContentDetail({ kind }: { kind: Kind }) {
         {item.image_url && (
           <div className="content-cover">
             <img src={String(item.image_url)} alt="" />
+            <span>{project ? (lt ? "PROJEKTO ISTORIJA" : "PROJECT STORY") : (lt ? "NAUJAUSIA ISTORIJA" : "LATEST STORY")}</span>
           </div>
         )}
         <section className="content-body">

@@ -19,7 +19,8 @@ function inline(text: string): ReactNode[] {
   });
 }
 export default function MarkdownContent({ text }: { text: string }) {
-  const blocks = text.split(/\n{2,}/).filter(Boolean);
+  const normalizedText = text.replace(/\\r\\n/g, "\n").replace(/\\n/g, "\n");
+  const blocks = normalizedText.split(/\n{2,}/).filter(Boolean);
   return (
     <>
       {blocks.map((block, i) => {
