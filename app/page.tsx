@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import PageTracker from "../components/PageTracker";
 import { supabase } from "../lib/supabase";
+import { PublicHeader } from "../components/PublicChrome";
 
 type Lang = "lt" | "en";
 
@@ -21,7 +22,6 @@ function settingText(value?: string) {
 
 const copy = {
   lt: {
-    nav: ["Veiklos", "Projektai", "Straipsniai", "Apie mus"],
     kicker: "SPORTAS · AUGIMAS · BENDRUOMENĖ",
     hero: ["Auginame talentą.", "Stipriname žmogų."],
     intro: "Kuriame sporto patirtis, kuriose vaikai ir jaunimas mokosi ne tik žaisti krepšinį, bet ir pasitikėti savimi, bendradarbiauti bei siekti savo tikslų.",
@@ -37,7 +37,6 @@ const copy = {
     contactText: "Ieškote treniruočių, stovyklos ar patikimo Erasmus+ partnerio? Parašykite — atsakysime asmeniškai.",
   },
   en: {
-    nav: ["Activities", "Projects", "Articles", "About us"],
     kicker: "SPORT · GROWTH · COMMUNITY",
     hero: ["Growing talent.", "Strengthening people."],
     intro: "We help children and young people discover the joy of movement, build confidence and grow as a team — on and beyond the court.",
@@ -67,11 +66,7 @@ export default function Home() {
   const toggle = () => { const n = lang === "lt" ? "en" : "lt"; setLang(n); localStorage.setItem("little-talents-language", n); document.documentElement.lang = n; };
   return <main className="lt-site">
     <PageTracker path="/" />
-    <header className="lt-nav">
-      <a className="lt-logo" href="#top"><b>MT</b><span>MAŽIEJI<br/>TALENTAI</span></a>
-      <nav>{t.nav.map((x,i)=><a key={x} href={["/veiklos","/projektai","/straipsniai","/apie-mus"][i]}>{x}</a>)}</nav>
-      <button onClick={toggle}>{lang.toUpperCase()} ↔</button>
-    </header>
+    <PublicHeader lang={lang} onToggle={toggle} />
     <section className="lt-hero" id="top">
       <div className="lt-hero-copy"><small>{t.kicker}</small><h1>{customHeroLines?.length ? customHeroLines.map((line, index) => <span key={line}>{index > 0 && <br/>}{index === 0 ? line : <em>{line}</em>}</span>) : <>{t.hero[0]}<br/><em>{t.hero[1]}</em></>}</h1><p>{settingText(settings[`hero_text_${lang}`]) || t.intro}</p><div><a className="lt-btn orange" href="#veiklos">{t.start} →</a><a className="lt-btn ghost" href="/kontaktai">{t.partner}</a></div></div>
       <div className="lt-hero-photo"><img src={settings.hero_image_url || "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=1600&q=90"} alt="Jaunieji krepšininkai sporto salėje"/><span>{t.since}</span></div>

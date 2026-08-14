@@ -3533,7 +3533,8 @@ footer {
 
 /* Shared navigation and footer for every public subpage. */
 .public-header {
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 50;
   display: grid;
   grid-template-columns: auto 1fr auto;
@@ -3543,6 +3544,10 @@ footer {
   border-bottom: 1px solid #1e29221f;
   background: rgba(247, 242, 231, .96);
   backdrop-filter: blur(14px);
+}
+.lt-site > .public-header {
+  background: rgba(247, 241, 229, .97);
+  color: var(--charcoal);
 }
 .public-header .brand { color: var(--forest); }
 .public-nav-links {
