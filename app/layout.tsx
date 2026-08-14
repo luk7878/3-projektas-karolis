@@ -16,14 +16,14 @@ export const metadata: Metadata = {
       "Krepšinis, jaunimo sportas, stovyklos ir įtrauki Erasmus+ bendruomenė Kaune.",
     images: [
       {
-        url: "/og.png",
+        url: "/og-v2.png",
         width: 1536,
         height: 909,
         alt: "Mažieji talentai — jaunimo sporto bendruomenė.",
       },
     ],
   },
-  twitter: { card: "summary_large_image", images: ["/og.png"] },
+  twitter: { card: "summary_large_image", images: ["/og-v2.png"] },
 };
 
 export default function RootLayout({
