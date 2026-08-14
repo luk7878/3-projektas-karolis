@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import PageTracker from "../../components/PageTracker";
+import { PublicFooter, PublicHeader } from "../../components/PublicChrome";
 
 const activities = [
   { n: "01", title: "Krepšinio treniruotės", text: "Reguliarios treniruotės vaikams ir jaunimui Kaune bei aplinkiniuose rajonuose. Mokome krepšinio technikos, žaidimo supratimo, komandinio darbo ir atsakomybės.", meta: "REGULIARIAI · KAUNAS", image: "https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&w=1200&q=85" },
@@ -16,9 +17,10 @@ export default function ActivitiesPage() {
   const lt = lang === "lt";
   return <main className="activities-page">
     <PageTracker path="/veiklos" />
-    <header className="content-nav"><a className="brand" href="/"><span className="brand-mark">MT</span><span className="brand-name">MAŽIEJI TALENTAI</span></a><div><a href="/">← {lt ? "Pradžia" : "Home"}</a><button onClick={() => setLang(lt ? "en" : "lt")}>{lang.toUpperCase()} ⇄</button></div></header>
+    <PublicHeader lang={lang} onToggle={() => setLang(lt ? "en" : "lt")} />
     <section className="activities-hero"><small>01 / {lt ? "VEIKLOS" : "ACTIVITIES"}</small><h1>{lt ? <>Sportas, kuris<br/><em>augina žmogų.</em></> : <>Sport that<br/><em>helps people grow.</em></>}</h1><p>{lt ? "Nuo pirmojo kamuolio prisilietimo iki tarptautinių projektų — kuriame nuoseklų kelią vaikui judėti, mokytis ir jaustis komandos dalimi." : "From the first touch of a ball to international projects, we create a pathway for every child to move, learn and belong."}</p></section>
     <section className="activities-list">{activities.map((a) => <article key={a.n}><div className="activity-image"><img src={a.image} alt=""/></div><div className="activity-copy"><span>{a.n}</span><small>{a.meta}</small><h2>{a.title}</h2><p>{a.text}</p><a href="/kontaktai">{lt ? "Domina ši veikla" : "I’m interested"} →</a></div></article>)}</section>
     <section className="activities-cta"><h2>{lt ? "Atraskite savo vietą komandoje." : "Find your place on the team."}</h2><p>{lt ? "Parašykite vaiko amžių ir kuo domitės — pasiūlysime tinkamiausią veiklą." : "Tell us the child’s age and interests, and we’ll suggest the right activity."}</p><a href="/kontaktai">{lt ? "Susisiekti" : "Contact us"} →</a></section>
+    <PublicFooter lang={lang} />
   </main>;
 }

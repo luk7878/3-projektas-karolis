@@ -1,13 +1,9 @@
+import { PublicFooter, PublicHeader } from "../../components/PublicChrome";
+
 export default function PrivacyPage() {
   return (
     <main className="legal-page">
-      <header className="content-nav">
-        <a className="brand" href="/">
-          <span className="brand-mark">MT</span>
-          <span className="brand-name">SKEPTIC YOUTH</span>
-        </a>
-        <a href="/">← Pradžia</a>
-      </header>
+      <PublicHeader />
       <article>
         <div className="section-label">[ ATNAUJINTA 2026-08-12 ]</div>
         <h1>Privatumo politika</h1>
@@ -61,6 +57,7 @@ export default function PrivacyPage() {
           Atnaujinę šią politiką, šiame puslapyje pakeisime atnaujinimo datą.
         </p>
       </article>
+      <PublicFooter />
     </main>
   );
 }

@@ -1,6 +1,7 @@
 "use client";
 import { FormEvent, useEffect, useState } from "react";
 import { supabase } from "../../lib/supabase";
+import { PublicFooter, PublicHeader } from "../../components/PublicChrome";
 export default function ContactPage() {
   const [lang, setLang] = useState<"lt" | "en">("lt"),
     [sent, setSent] = useState(false),
@@ -40,16 +41,7 @@ export default function ContactPage() {
   };
   return (
     <main className="contact-page">
-      <header className="content-nav">
-        <a className="brand" href="/">
-          <span className="brand-mark">MT</span>
-          <span className="brand-name">MAŽIEJI TALENTAI</span>
-        </a>
-        <div>
-          <a href="/">← {lt ? "Pradžia" : "Home"}</a>
-          <button onClick={toggle}>{lang.toUpperCase()} ⇄</button>
-        </div>
-      </header>
+      <PublicHeader lang={lang} onToggle={toggle} />
       <section className="contact-layout">
         <div className="contact-intro">
           <div className="section-label">
@@ -204,6 +196,7 @@ export default function ContactPage() {
           )}
         </div>
       </section>
+      <PublicFooter lang={lang} />
     </main>
   );
 }

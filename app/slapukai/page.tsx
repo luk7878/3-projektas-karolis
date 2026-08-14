@@ -1,13 +1,9 @@
+import { PublicFooter, PublicHeader } from "../../components/PublicChrome";
+
 export default function CookiesPage() {
   return (
     <main className="legal-page">
-      <header className="content-nav">
-        <a className="brand" href="/">
-          <span className="brand-mark">MT</span>
-          <span className="brand-name">SKEPTIC YOUTH</span>
-        </a>
-        <a href="/">← Pradžia</a>
-      </header>
+      <PublicHeader />
       <article>
         <div className="section-label">[ SKAIDRUMAS ]</div>
         <h1>Slapukų informacija</h1>
@@ -41,6 +37,7 @@ export default function CookiesPage() {
           .
         </p>
       </article>
+      <PublicFooter />
     </main>
   );
 }

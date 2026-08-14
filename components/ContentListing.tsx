@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
+import { PublicFooter, PublicHeader } from "./PublicChrome";
 export default function ContentListing({
   kind,
 }: {
@@ -31,16 +32,7 @@ export default function ContentListing({
     };
   return (
     <main className="listing-page">
-      <header className="content-nav">
-        <a className="brand" href="/">
-          <span className="brand-mark">MT</span>
-          <span className="brand-name">MAŽIEJI TALENTAI</span>
-        </a>
-        <div>
-          <a href="/">← {lt ? "Pradžia" : "Home"}</a>
-          <button onClick={toggle}>{language.toUpperCase()} ⇄</button>
-        </div>
-      </header>
+      <PublicHeader lang={language} onToggle={toggle} />
       <section className="listing-intro">
         <div className="section-label">
           [{" "}
@@ -110,6 +102,7 @@ export default function ContentListing({
           ))
         )}
       </section>
+      <PublicFooter lang={language} />
     </main>
   );
 }

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../../lib/supabase";
 import PageTracker from "../../components/PageTracker";
+import { PublicFooter, PublicHeader } from "../../components/PublicChrome";
 
 const team = [
   {
@@ -66,16 +67,7 @@ export default function AboutPage() {
   return (
     <main className="about-page">
       <PageTracker path="/apie-mus" />
-      <header className="content-nav">
-        <a className="brand" href="/">
-          <span className="brand-mark">MT</span>
-          <span className="brand-name">MAŽIEJI TALENTAI</span>
-        </a>
-        <div>
-          <a href="/">← {lt ? "Pradžia" : "Home"}</a>
-          <button onClick={toggle}>{lang.toUpperCase()} ⇄</button>
-        </div>
-      </header>
+      <PublicHeader lang={lang} onToggle={toggle} />
       <section className="about-hero">
         <div className="section-label light">
           [ {lt ? "APIE MUS" : "ABOUT US"} ]
@@ -249,6 +241,7 @@ export default function AboutPage() {
           {lt ? "Siūlyti partnerystę" : "Propose a partnership"} ↗
         </a>
       </section>
+      <PublicFooter lang={lang} />
     </main>
   );
 }

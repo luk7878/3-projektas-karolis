@@ -4,6 +4,7 @@ import { useParams, useSearchParams } from "next/navigation";
 import { supabase } from "../lib/supabase";
 import MarkdownContent from "./MarkdownContent";
 import PageTracker from "./PageTracker";
+import { PublicFooter, PublicHeader } from "./PublicChrome";
 type Kind = "articles" | "projects";
 type Row = Record<string, string | boolean | null>;
 export default function ContentDetail({ kind }: { kind: Kind }) {
@@ -77,25 +78,7 @@ export default function ContentDetail({ kind }: { kind: Kind }) {
       <PageTracker
         path={`/${project ? "projektai" : "straipsniai"}/${String(item.slug || params.slug)}`}
       />
-      <header className="content-nav">
-        <a className="brand" href="/">
-          <span className="brand-mark">MT</span>
-          <span className="brand-name">MAŽIEJI TALENTAI</span>
-        </a>
-        <div>
-          <a href={project ? "/projektai" : "/straipsniai"}>
-            ←{" "}
-            {project
-              ? lt
-                ? "Visi projektai"
-                : "All projects"
-              : lt
-                ? "Visi straipsniai"
-                : "All articles"}
-          </a>
-          <button onClick={toggle}>{language.toUpperCase()} ⇄</button>
-        </div>
-      </header>
+      <PublicHeader lang={language} onToggle={toggle} />
       <article>
         <section className="content-hero">
           <span className="content-hero-mark" aria-hidden="true">
@@ -263,13 +246,7 @@ export default function ContentDetail({ kind }: { kind: Kind }) {
           </a>
         </section>
       </article>
-      <footer className="content-footer">
-        <span>
-          © 2026{" "}
-          {lt ? "Mažieji talentai" : "Little Talents"}
-        </span>
-        <a href="/">{lt ? "Pradžia" : "Home"} ↑</a>
-      </footer>
+      <PublicFooter lang={language} />
     </main>
   );
 }
