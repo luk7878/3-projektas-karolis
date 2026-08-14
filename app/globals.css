@@ -3892,6 +3892,9 @@ footer {
 .contact-intro::after { color: var(--berry); opacity: .15; }
 .contact-direct > small { color: var(--berry); }
 .contact-channels > * { color: var(--forest); border-color: #244b3a35; }
+.contact-channels > a,
+.contact-channels > a b,
+.contact-channels > div b { color: var(--forest); }
 .contact-channels span { color: #68736b; }
 .contact-channels i { color: var(--berry); }
 .contact-form-wrap { background-color: var(--forest); }
