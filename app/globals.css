@@ -1,11 +1,17 @@
 
 :root {
-  --ink: #071d35;
-  --paper: #f5f2ea;
-  --lime: #72c7e7;
-  --blue: #0d3153;
-  --coral: #ff6b35;
-  --yellow: #ffd166;
+  --ink: #202822;
+  --paper: #f7f1e5;
+  --lime: #f1c95b;
+  --blue: #244b3a;
+  --coral: #a93f55;
+  --yellow: #f1c95b;
+  --forest: #244b3a;
+  --cream: #f7f1e5;
+  --berry: #a93f55;
+  --butter: #f1c95b;
+  --clay: #d78061;
+  --charcoal: #202822;
 }
 * {
   box-sizing: border-box;
