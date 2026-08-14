@@ -1,0 +1,1 @@
+import{t as e}from"./framework~index~layout~page~page~page~page~page~page~app-page-cache-render~app-page-cache~a~np604id3-fRnUMvL7.js";import{t}from"./ContentListing-BTYNd0ZQ.js";var n=e();function r(){return(0,n.jsx)(t,{kind:`projects`})}export{r as default};

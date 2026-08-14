@@ -1,0 +1,1 @@
+import{i as e,t}from"./react-BLIkYfoN.js";import{t as n}from"./supabase-BJDrhilL.js";var r=e(t(),1);function i({path:e}){return(0,r.useEffect)(()=>{let t=`viewed:${e}:${new Date().toISOString().slice(0,10)}`;localStorage.getItem(t)||(localStorage.setItem(t,`1`),n.from(`page_views`).insert({path:e}))},[e]),null}export{i as t};

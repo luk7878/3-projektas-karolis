@@ -1,0 +1,1 @@
+import{t as e}from"./server-BKevd9-r.js";var t=e(()=>{throw Error(`Unexpectedly client reference export 'default' is called on server`)},`4b59e5145c16`,`default`);export{t as default};

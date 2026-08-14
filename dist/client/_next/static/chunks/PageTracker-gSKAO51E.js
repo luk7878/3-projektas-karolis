@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-hePW80VL.js";import{i as t}from"./framework-w3QbIPEH.js";import{t as n}from"./supabase-DcqyLKaL.js";var r=e(t(),1);function i({path:e}){return(0,r.useEffect)(()=>{let t=`viewed:${e}:${new Date().toISOString().slice(0,10)}`;localStorage.getItem(t)||(localStorage.setItem(t,`1`),n.from(`page_views`).insert({path:e}))},[e]),null}export{i as t};
